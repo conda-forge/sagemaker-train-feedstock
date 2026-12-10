@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "1.31.0"
+  version: "1.32.0"
 
 package:
   name: sagemaker-train
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/s/sagemaker-train/sagemaker_train-${{ version }}.tar.gz
-  sha256: 8b2a0652e1adcd1f7f08ad8625e83dbc503905cb872560093c13ad29dc8fbb5f
+  sha256: d46f088284e20b5d26b51fcf1fa0fd4cd8f38f7cd877ef41a2c01d9b5d4e98fb
 
 build:
   number: 0
